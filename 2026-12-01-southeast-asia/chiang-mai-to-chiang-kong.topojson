@@ -1,22 +1,5 @@
 {
-  "type": "Topology",
-  "objects": {
-    "example": {
-      "type": "GeometryCollection",
-      "geometries": [
-        {
-          "type": "Point",
-          "properties": {"prop0": "value0"},
-          "coordinates": [18.795278, 98.998611]
-        },
-        {
-          "type": "LineString",
-          "properties": {"prop0": "value0", "prop1": 0},
-          "arcs": [0]
-        }
-      ]
-    }
-  },
-  
-  "arcs": [[[18.795278, 98.998611], [19.909444, 99.8275]]]
+  "type": "Feature",
+  "geometry": { "type": "LineString", "coordinates": [[98.998611, 18.795278], [99.8275, 19.909444]] },
+  "properties": { "name": "Chiang Mai to Chiang Rai" }
 }
