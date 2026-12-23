@@ -7,7 +7,7 @@
         {
           "type": "Point",
           "properties": {"prop0": "value0"},
-          "coordinates": [4000, 5000]
+          "coordinates": [18.795278, 98.998611]
         },
         {
           "type": "LineString",
@@ -16,5 +16,7 @@
         }
       ]
     }
-  }
+  },
+  
+  "arcs": [[[18.795278, 98.998611], [19.909444, 99.8275]]]
 }
