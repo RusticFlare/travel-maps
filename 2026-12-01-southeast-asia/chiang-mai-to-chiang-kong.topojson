@@ -1,11 +1,32 @@
 {
-  "type": "Feature",
-  "geometry": {
-    "type": "LineString",
-    "coordinates": [
-      [98.998611, 18.795278],
-      [99.8275, 19.909444],
-      [100.40461, 20.26125]
-    ]
-  }
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [98.998611, 18.795278],
+          [99.8275, 19.909444],
+          [100.40461, 20.26125]
+        ]
+      },
+      "properties": { "name": "route" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [98.998611, 18.795278] },
+      "properties": { "name": "Chiang Mai" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [99.8275, 19.909444] },
+      "properties": { "name": "Chiang Rai" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [100.40461, 20.26125] },
+      "properties": { "name": "Chiang Khong" }
+    }
+  ]
 }
